@@ -1,0 +1,14 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+store.standoff2.com	TRUE	/	FALSE	1999999999	__cflb	0H28v5oHZwxUf5XqnC4Yki9z32odczSmkQ1estHCHYq
+store.standoff2.com	TRUE	/	FALSE	1999999999	_cfuvid	JCC48elvTfaCEXy4ShbFay4_D0O7GrtbFmG0n1ZnnMI-1769699857.4387326-1.0.1.1-vtUszKQkN1_klfh2lSJimpoSM3elm8Ngt0Sk0.KOP88
+store.standoff2.com	TRUE	/	FALSE	1999999999	SameSite	None
+store.standoff2.com	TRUE	/	FALSE	1999999999	Exp_NewStore_v24	Option_B
+store.standoff2.com	TRUE	/	FALSE	1999999999	Exp_NewStore_v25	Option_A
+store.standoff2.com	TRUE	/	FALSE	1999999999	Exp_System_v5	Option_A
+store.standoff2.com	TRUE	/	FALSE	1999999999	Exp_System_v6	Option_A
+.challenges.cloudflare.com	TRUE	/	FALSE	1999999999	_cfuvid	KHaPUmuGyO.yBGQ3u6CHI6voUVxFdGaysJ28_x0EDSQ-1769699859595-0.0.1.1-604800000
+challenges.cloudflare.com	TRUE	/	FALSE	1999999999	SameSite	None
+standoff2.com	TRUE	/	FALSE	1999999999	__cf_bm	FBnU77.97Y9WvIbsDowXQna2RhH.oxTOxCCtFWG1pdg-1769699860.2148583-1.0.1.1-ktcPE4qkf5R7WtlzsnDzOaBNE9gYYCULzBb81KM9dJP4eNBXZc1FAeuUVYAhavKhSWGyHPyO.AnzVCmcilA365UnjyVHqDtI3O2GxWOad2B00DmzSHk4J_VRX3c1t_Tg
+.yandex.ru	TRUE	/	FALSE	1999999999	bh	YJT07csGag/s69e6D7udubEG1e+fzg4=
+
